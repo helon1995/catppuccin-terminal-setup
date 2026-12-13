@@ -1,0 +1,173 @@
+{
+    "$help":  "https://aka.ms/terminal-documentation",
+    "$schema":  "https://aka.ms/terminal-profiles-schema",
+    "actions":  [
+                    {
+                        "command":  {
+                                        "action":  "copy",
+                                        "singleLine":  false
+                                    },
+                        "id":  "User.copy.644BA8F2"
+                    },
+                    {
+                        "command":  "paste",
+                        "id":  "User.paste"
+                    },
+                    {
+                        "command":  {
+                                        "action":  "splitPane",
+                                        "split":  "auto",
+                                        "splitMode":  "duplicate"
+                                    },
+                        "id":  "User.splitPane.A6751878"
+                    },
+                    {
+                        "command":  "find",
+                        "id":  "User.find"
+                    }
+                ],
+    "copyFormatting":  "none",
+    "copyOnSelect":  false,
+    "defaultProfile":  "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "keybindings":  [
+                        {
+                            "id":  "User.copy.644BA8F2",
+                            "keys":  "ctrl+c"
+                        },
+                        {
+                            "id":  "User.find",
+                            "keys":  "ctrl+shift+f"
+                        },
+                        {
+                            "id":  "User.paste",
+                            "keys":  "ctrl+v"
+                        },
+                        {
+                            "id":  "User.splitPane.A6751878",
+                            "keys":  "alt+shift+d"
+                        }
+                    ],
+    "newTabMenu":  [
+                       {
+                           "type":  "remainingProfiles"
+                       }
+                   ],
+    "profiles":  {
+                     "defaults":  {
+                                      "font":  {
+                                                   "face":  "JetBrainsMono Nerd Font"
+                                               },
+                                      "colorScheme":  "Catppuccin Macchiato",
+                                      "opacity":  80,
+                                      "useAcrylic":  true,
+                                      "tabColor":  "#c6a0f6"
+                                  },
+                     "list":  [
+                                  {
+                                      "commandline":  "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                                      "guid":  "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                                      "hidden":  false,
+                                      "name":  "Windows PowerShell",
+                                      "colorScheme":  "Catppuccin Macchiato",
+                                      "opacity":  80,
+                                      "useAcrylic":  true,
+                                      "tabColor":  "#8aadf4"
+                                  },
+                                  {
+                                      "commandline":  "%SystemRoot%\\System32\\cmd.exe",
+                                      "guid":  "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                                      "hidden":  false,
+                                      "name":  "命令提示符",
+                                      "colorScheme":  "Catppuccin Macchiato",
+                                      "opacity":  80,
+                                      "useAcrylic":  true,
+                                      "tabColor":  "#eed49f"
+                                  },
+                                  {
+                                      "guid":  "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                                      "hidden":  false,
+                                      "name":  "Azure Cloud Shell",
+                                      "source":  "Windows.Terminal.Azure",
+                                      "colorScheme":  "Catppuccin Macchiato",
+                                      "opacity":  80,
+                                      "useAcrylic":  true,
+                                      "tabColor":  "#8bd5ca"
+                                  }
+                              ]
+                 },
+    "schemes":  [
+                    {
+                        "name":  "Catppuccin Mocha",
+                        "black":  "#45475a",
+                        "red":  "#f38ba8",
+                        "green":  "#a6e3a1",
+                        "yellow":  "#f9e2af",
+                        "blue":  "#89b4fa",
+                        "purple":  "#cba6f7",
+                        "cyan":  "#94e2d5",
+                        "white":  "#bac2de",
+                        "brightBlack":  "#585b70",
+                        "brightRed":  "#f38ba8",
+                        "brightGreen":  "#a6e3a1",
+                        "brightYellow":  "#f9e2af",
+                        "brightBlue":  "#89b4fa",
+                        "brightPurple":  "#cba6f7",
+                        "brightCyan":  "#94e2d5",
+                        "brightWhite":  "#a6adc8",
+                        "background":  "#1e1e2e",
+                        "foreground":  "#cdd6f4",
+                        "selectionBackground":  "#585b70",
+                        "cursorColor":  "#f5e0dc"
+                    },
+                    {
+                        "name":  "Catppuccin Latte",
+                        "black":  "#7c7f93",
+                        "red":  "#d20f39",
+                        "green":  "#40a02b",
+                        "yellow":  "#df8e1d",
+                        "blue":  "#1e66f5",
+                        "purple":  "#8839ef",
+                        "cyan":  "#179299",
+                        "white":  "#bcc0cc",
+                        "brightBlack":  "#9ca0b0",
+                        "brightRed":  "#d20f39",
+                        "brightGreen":  "#40a02b",
+                        "brightYellow":  "#df8e1d",
+                        "brightBlue":  "#1e66f5",
+                        "brightPurple":  "#8839ef",
+                        "brightCyan":  "#179299",
+                        "brightWhite":  "#acb0be",
+                        "background":  "#eff1f5",
+                        "foreground":  "#4c4f69",
+                        "selectionBackground":  "#ccd0da",
+                        "cursorColor":  "#dc8a78"
+                    },
+                    {
+                        "name":  "Catppuccin Macchiato",
+                        "black":  "#494d64",
+                        "red":  "#ed8796",
+                        "green":  "#a6da95",
+                        "yellow":  "#eed49f",
+                        "blue":  "#8aadf4",
+                        "purple":  "#c6a0f6",
+                        "cyan":  "#8bd5ca",
+                        "white":  "#b8c0e0",
+                        "brightBlack":  "#6e738d",
+                        "brightRed":  "#ed8796",
+                        "brightGreen":  "#a6da95",
+                        "brightYellow":  "#eed49f",
+                        "brightBlue":  "#8aadf4",
+                        "brightPurple":  "#c6a0f6",
+                        "brightCyan":  "#8bd5ca",
+                        "brightWhite":  "#a5adcb",
+                        "background":  "#24273a",
+                        "foreground":  "#cad3f5",
+                        "selectionBackground":  "#494d64",
+                        "cursorColor":  "#f4dbd6"
+                    }
+                ],
+    "themes":  [
+
+               ],
+    "theme":  "dark"
+}
